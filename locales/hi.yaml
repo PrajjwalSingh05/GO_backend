@@ -1,0 +1,9 @@
+- id: greeting
+  translation: "नमस्ते, {{.Name}}!"
+
+
+
+
+
+
+
